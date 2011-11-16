@@ -1,6 +1,3 @@
-
-**(UNDER CONSTRUCTION)**
-
 This page will overview pros and cons of possible technologies for the client side medieval notation editor, NEON.js.
 
 A primary goal of the Single Interface for Music Score Searching and Analysis (SIMSSA) project is to provide a publically available web application that can perform musical notation editing, recognition, and recognition correction of older musical notation systems. NEON.js is a step in this direction.
