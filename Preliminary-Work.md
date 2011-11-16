@@ -87,22 +87,6 @@ Given that _Aruspix_ is a desktop application, a client-server architecture is n
         <td>Directly available online as a web application.</td>
         <td></td>
     </tr>
-    <tr>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-    </tr>
 </table>
 
 ### Javascript Canvas/SVG Libraries and Tools Investigated
