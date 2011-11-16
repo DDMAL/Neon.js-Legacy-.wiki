@@ -25,7 +25,7 @@ Given that _Aruspix_ is a desktop application, a client-server architecture is n
 		<td>SVG rendering implementation incomplete even for common music notation. Laurent mentioned in an email that, "I did not update the SVG output format, ... there is no system or layer, for example."</td>
 	</tr>
 	<tr>
-		<td>Beginning code base for neume editor versus a brand new project.</td>
+	    <td>Beginning code base for neume editor versus a brand new project.</td>
 		<td>Neume editor within <i>Aruspix</i> is still in beginning stages of development.</td>
 	</tr>
 	<tr>
@@ -50,11 +50,6 @@ Given that _Aruspix_ is a desktop application, a client-server architecture is n
 	</tr>
 </table>
 
-### Known Development Time-sinks
-* Developing protocol for sending information between the client and server.
-* _Aruspix_ editor MEI import/export.
-* Festa dias font clean-up.
-
 ### Javascript SVG Libraries Investigated
 * [[jQuery SVG|http://keith-wood.name/svg.html]]
 	* (+) Allows groups and group transformations.
@@ -63,13 +58,16 @@ Given that _Aruspix_ is a desktop application, a client-server architecture is n
 * [[Raphaël|http://raphaeljs.com/]]
 	* (+) Easy to use. Fast development.
 	* (+) Click and drag functionality. Many animations built in.
-	* (-) SVG import not natively available in the library. Open source library available to import SVG ([[raphaël-svg-import|https://github.com/wout/raphael-svg-import]]), but is not complete for our purposes (in README: TODO SVG group to Raphaël set conversion). 
+	* (-) SVG import not natively available in the library. Open source library available to import SVG ([[raphaël-svg-import|https://github.com/wout/raphael-svg-import]]), but is not complete for our purposes (in README, "TODO: SVG group to Raphaël set conversion"). 
 	* (-) Dragging sets (ie., set containing note head and stem) not natively available in the library.
 	* (-) Bug? Can not handle nested transformations (translations, rotations, and scalings).
 
-## Homebrew Canvas/SVG
+### Known Development Time-sinks
+* Developing protocol for sending information between the client and server.
+* _Aruspix_ editor MEI import/export.
+* Festa dias font clean-up.
 
-- fonts as .js?
+## Homebrew Canvas/SVG
 
 <table>
 	<tr>
@@ -84,8 +82,44 @@ Given that _Aruspix_ is a desktop application, a client-server architecture is n
 		<td>Development in javascript is arguably faster than development in C++. There are many libraries written in javascript for user interface commands and events (jQuery, etc.)</td>
 		<td>Since libMEI is not ported to javascript, import/export MEI to render in the editor would have to be implemented.</td>
 	</tr>
+    <tr>
+        <td>Since all manipulations are done on the client side, fast and almost instantaneous results.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Directly available online as a web application.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
 </table>
 
 ### Javascript Canvas/SVG Libraries and Tools Investigated
 * [[VexFlow|http://vexflow.com/]]
-* [[Cloud Composer 5|http://www.gregjopa.com/2011/08/html5-cloud-composer-app/]]
+    * (+) Directly converts internal data structure to HTML5 canvas.
+    * (+) Keeps a representation of the musical structures in memory on the client side. Access to both graphical and musical information.
+    * (+) Keeps a map of note coordinates to easily figure out what is being clicked on.
+    * (+) Source code is modularized well. Would only have to touch a few classes (namely, formatter.js, timesignature.js, stavenote.js, note.js) to remove the time signature information. Or we could leave it as is and take an approach similar to Finale medieval editor and dynamically change the time signature information on the fly as notes are added and changed.
+    * (-) Currently only supports common music notation. Would have to fork the github repository and modify for medieval notation. Would have to modify the formatter (rendering engine) to not consider time signature information, 4 staff lines, etc.
+* [[Cloud Composer 5|http://www.gregjopa.com/2011/08/html5-cloud-composer-app/]]: a very simple (more proof of concept) editor using VexFlow.
+    * (+) A good starting point.
+    * (-) By no means complete. A lot is hardcoded since this was a hack implemented in a day at Google’s HTML5 Web App Hackathon event in Chicago, IL.
+
+### Known Development Time-sinks
+* Modifying VexFlow data structure and rendering formatter for neumes.
+* Converting neume font to .js and using it within VexFlow.
+* Import/Export MEI
