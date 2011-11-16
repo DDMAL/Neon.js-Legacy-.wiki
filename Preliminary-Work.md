@@ -7,9 +7,9 @@ A primary goal of the Single Interface for Music Score Searching and Analysis (S
 
 ## Aruspix to SVG
 
-[[Aruspix|http://www.aruspix.net/project.html]] is a C++ application that, among many other features, performs optical music recognition and offers a viewer and music editor for visualisation of the results. On the back end, _Aruspix_ uses [[libMEI|https://github.com/DDMAL/libmei]] to create and maintain a representation of the transcription that conforms to the Music Encoding Initiative (MEI).
+[[Aruspix|http://www.aruspix.net/project.html]] is a C++ application that, among many other features, performs optical music recognition and offers a viewer and music editor for visualisation of the results. On the back end, _Aruspix_ uses [[libMEI|https://github.com/DDMAL/libmei]] to create and maintain a representation of the transcription that conforms to the Music Encoding Initiative (MEI) 2012 schema.
 
-Given that _Aruspix_ is a desktop application, a client-server architecture is necessary in order to make the editor web accessible. 
+Given that _Aruspix_ is a desktop application, a client-server architecture is necessary in order to make the editor web accessible. In other words, the javascript editor would have to send score modification information to _Aruspix_ on the server, which would process the request (update the libMEI data structure) and create a response for the client to process.
 
 <table>
 	<tr>
@@ -29,27 +29,43 @@ Given that _Aruspix_ is a desktop application, a client-server architecture is n
 		<td>Neume editor within <i>Aruspix</i> is still in beginning stages of development.</td>
 	</tr>
 	<tr>
-		<td></td>
-		<td>Each note movement or score modification on the client must be sent back to the <i>Aruspix</i> server to do sanity checks, update the data model, and rerender the SVG file to send back to the client. Potential for large latency of a server response.</td>
+		<td>In the end, <i>Aruspix</i> will generate a valid MEI document from the maintaned libMEI data structure in memory.</td>
+		<td>MEI import/export for medieval notation has not been implemented yet in the <i>Aruspix</i> editor.</td>
 	</tr>
 	<tr>
 		<td></td>
-		<td>Double the work? Must implement the neume editor within <i>Aruspix</i>, followed by the javascript editor on the web. The problem is that the javascript editor will need sufficient musical knowledge to operate efficiently. We could implement a musically unaware frontend, responsible only for graphical manipulations, and then send coordinates to the server to do the sanity checks; implemented in this way, the lag will likely become unmanageable.</td>
+		<td>Each note movement or score modification on the client must be sent back to <i>Aruspix</i> running on the server to do sanity checks, update the data model, and possibly rerender the SVG file to send back to the client. Potential for large latency of a server response.</td>
 	</tr>
-
+	<tr>
+		<td></td>
+		<td>Double the work? Must implement the neume editor within <i>Aruspix</i>, followed by the javascript editor on the web. The problem is that the javascript editor will need sufficient musical knowledge (ie., moving note on the y-axis must snap to valid pitch locations) to operate efficiently. We could implement a musically unaware frontend, responsible only for graphical manipulations, and then send coordinates to the server to do the sanity checks; implemented in this way, the lag will likely become unmanageable.</td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>Client-server architecture increases system complexity. Harder to debug.</td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>Have to host <i>Aruspix</i> on a server and write a CGI wrapper to receive incoming requests and route them to <i>Aruspix</i>.</td>
+	</tr>
 </table>
 
 ### Known Development Time-sinks
 * Developing protocol for sending information between the client and server.
+* _Aruspix_ editor MEI import/export.
+* Festa dias font clean-up.
 
 ### Javascript SVG Libraries Investigated
 * [[jQuery SVG|http://keith-wood.name/svg.html]]
-	* (+)
-	* (-) More for drawing than manipulating (drag, drop, etc.)
+	* (+) Allows groups and group transformations.
+	* (+) Allows SVG to be loaded inline or from a file.
+	* (-) No click and drag functionality built into the library. Would have to be written from coordinates received from onClick events.
 * [[Raphaël|http://raphaeljs.com/]]
-	* (+) 
+	* (+) Easy to use. Fast development.
+	* (+) Click and drag functionality. Many animations built in.
 	* (-) SVG import not natively available in the library. Open source library available to import SVG ([[raphaël-svg-import|https://github.com/wout/raphael-svg-import]]), but is not complete for our purposes (in README: TODO SVG group to Raphaël set conversion). 
 	* (-) Dragging sets (ie., set containing note head and stem) not natively available in the library.
+	* (-) Bug? Can not handle nested transformations (translations, rotations, and scalings).
 
 ## Homebrew Canvas/SVG
 
@@ -66,6 +82,10 @@ Given that _Aruspix_ is a desktop application, a client-server architecture is n
 	</tr>
 	<tr>
 		<td>Development in javascript is arguably faster than development in C++. There are many libraries written in javascript for user interface commands and events (jQuery, etc.)</td>
-		<td></td>
+		<td>Since libMEI is not ported to javascript, import/export MEI to render in the editor would have to be implemented.</td>
 	</tr>
 </table>
+
+### Javascript Canvas/SVG Libraries and Tools Investigated
+* [[VexFlow|http://vexflow.com/]]
+* [[Cloud Composer 5|http://www.gregjopa.com/2011/08/html5-cloud-composer-app/]]
