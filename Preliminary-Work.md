@@ -1,4 +1,3 @@
-
 This page will overview pros and cons of possible technologies for the client side medieval notation editor, NEON.js.
 
 A primary goal of the Single Interface for Music Score Searching and Analysis (SIMSSA) project is to provide a publically available web application that can perform musical notation editing, recognition, and recognition correction of older musical notation systems. NEON.js is a step in this direction.
@@ -112,5 +111,6 @@ Given that _Aruspix_ is a desktop application, a client-server architecture is n
 
 ### On Canvas versus SVG
 [[Great article|http://blogs.msdn.com/b/ie/archive/2011/04/22/thoughts-on-when-to-use-canvas-and-svg.aspx]] describing both the technologies and when it's best to use them.
+
 * Use SVG: "graphics model persists" versus Canvas "fire and forget". Use when you need to observe/print whole image, but also need to "drill into the detail". When you want to "include an interactive experience involving hover effects, selection, tabbing between items, and scaling." versus Canvas, which "requires you code your own hit detection using the event object’s mouse coordinates"-("Code can and does exist in the form of graphing libraries to enable specific hit detection on graphs using pixel data").
 * Use Canvas: when you require speed but "don’t require retention of what was drawn". If you need to manipulate individual pixels.
