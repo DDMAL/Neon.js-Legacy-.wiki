@@ -104,3 +104,6 @@ Given that _Aruspix_ is a desktop application, a client-server architecture is n
 * Modifying VexFlow data structure and rendering formatter for neumes.
 * Converting neume font to .js and using it within VexFlow.
 * Import/Export MEI
+
+### On Canvas versus SVG
+[[Great article|http://blogs.msdn.com/b/ie/archive/2011/04/22/thoughts-on-when-to-use-canvas-and-svg.aspx]] describing both the technologies and when it's best to use them.
