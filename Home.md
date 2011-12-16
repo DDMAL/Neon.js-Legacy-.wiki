@@ -2,4 +2,4 @@ Neon.js (Neume Editor ONline) is a medieval notation editor implemented in javas
 
 [[Preliminary Work]]
 
-[[Milestone Meetings]]
+[[Meetings]]
