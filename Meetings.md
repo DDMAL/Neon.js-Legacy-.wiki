@@ -47,3 +47,22 @@
 5. set up google clojure to modularize javascript code
 6. display first system (create algorithm to render staff lines to meet the neumes inside it)
 7. convert festadiesa_export.ttf to .svg then import through fabric.js (as individual svg)
+
+## Meeting (December 16, 2011)
+
+### Next steps over the holidays
+1. page and staff model
+2. draw staves
+3. read MEI, construct models, draw staves (scaling factor)
+4. Model for neumes
+5. Draw neumes on staff
+6. read MEI, construct models, draw neumes on staves
+
+### JSON vs. XML
+* select neume & change pitch. Get by ID
+    * jQuery: $("#_");
+    * jSON: walk data structure -> cache?
+* delete neume
+* add part to compound neume (explode)
+* insert neume (compress, headshape)
+* insert additionals (bar, episema, dots)
