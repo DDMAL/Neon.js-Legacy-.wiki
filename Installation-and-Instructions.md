@@ -7,7 +7,7 @@ Requirements
 ------------
 
  * tornado (pip install tornado)
- * python bindings of libmei (https://github.com/DDMAL/libmei)
+ * python bindings of the experimental-meisolesmes branch of libmei (https://github.com/DDMAL/libmei)
 
 Running the server
 ------------------
