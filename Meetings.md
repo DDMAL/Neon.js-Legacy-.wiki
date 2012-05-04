@@ -12,7 +12,7 @@
     * ie., take liber data and view it in NEON.js
 5. As a neume editor,
     * 4 line staff
-    * soleme style notation (square note shapes)
+    * solesmes style notation (square note shapes)
     * qulismas
     * liquescenes
     * clefs
