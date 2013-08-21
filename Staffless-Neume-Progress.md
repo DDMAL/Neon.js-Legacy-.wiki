@@ -1,0 +1,15 @@
+Here's an update on the progress of Neon.js for staffless neumes:
+
+1. I've updated all of the libraries that Neon.js depends on. The most major change was the newest version of Fabric.js, the HTML canvas drawing library. Many functions and object properties had changed since the version that the Neon.js was using, which was hacked on quickly by the Fabric.js developer to include functionality for grouping drawings on the canvas. Neon.js now uses a more stable release of Fabric.js.
+
+2. Keyboard shortcuts.
+
+3. Glyph opacity changing. This was a feature that was requested every time I presented Neon.js.
+
+4. After scouring google, I could not find a true type font for staffless neumes like those in the St. Gallen manuscript. Therefore, I couldn't extract SVG drawings from a font, like I did for the Liber Usualis, to display on the canvas in Neon.js. From the list of St. Gallen neumes I received from Timothy, I created custom SVG drawings in Adobe Illustrator for many of the neumes. These neume drawings are in a file in the Neon.js repository and can be displayed on the canvas.
+
+5. I've refactored all of the Neon.js source code to use "prototype chaining", which is JavaScript's version of inheritance, to allow code reuse across multiple document types. For example, there exists a neume class at the highest level, which stores basic information such as the bounding box size and position. Pitched neumes inherit from this class and add pitch information to the neume and provides functions to derive the neume name based on the pitches of notes within the neume. Staffless neumes also inherit from this class and provide alternate functions. The same structure exists for other musical elements (e.g., staves, clefs, etc). This structure allows Neon.js to be "easily" (notice the scare quotes … it'll still be a huge job!) extended to edit common Western music notation, should that be the goal in the future.
+
+6. Interface functions such as neumify, ungroup, and head shape change now work for staffless neumes. Since pitch can not be used to derive the neume name in the case of staffless neumes, the vertical position of puncta on the drawing surface determines the melodic movement of notes. Therefore, to draw a Clivis neume, two puncta are inserted with the second lower than the first, and the neumify button is pressed.
+
+While working on displaying and editing the multitude of liquescent neumes in Neon.js, it became obvious that I'm at a point in development where the representation of these neumes in the MEI document needs to be formalized. Looking at the table of St. Gallen neumes, it seems—at least from my understanding—that liquescence is more complicated in staffless neume notation than square-note notation, as there is liquescence of augmented and diminished neumes. The MEI document needs to store this information. As well, Andrew requested that neumes be paired with the corresponding syllables of chant in the MEI document.
