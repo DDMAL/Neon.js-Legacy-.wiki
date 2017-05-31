@@ -109,3 +109,123 @@ Meetings
 * Add part to compound neume (explode)
 * Insert neume (compress, headshape)
 * Insert additionals (bar, episema, dots)
+
+Preliminary Work
+================
+
+This page will overview pros and cons of possible technologies for the client side medieval notation editor, NEON.js.
+
+A primary goal of the Single Interface for Music Score Searching and Analysis (SIMSSA) project is to provide a publically available web application that can perform musical notation editing, recognition, and recognition correction of older musical notation systems. NEON.js is a step in this direction.
+
+## Aruspix to SVG
+
+[[Aruspix|http://www.aruspix.net/project.html]] is a C++ application that, among many other features, performs optical music recognition and offers a viewer and music editor for visualisation of the results. On the back end, _Aruspix_ uses [[libMEI|https://github.com/DDMAL/libmei]] to create and maintain a representation of the transcription that conforms to the Music Encoding Initiative (MEI) 2012 schema.
+
+Given that _Aruspix_ is a desktop application, a client-server architecture is necessary in order to make the editor web accessible. In other words, the javascript editor would have to send score modification information to _Aruspix_ on the server, which would process the request (update the libMEI data structure) and create a response for the client to process.
+
+<table>
+	<tr>
+		<th width="50%">Pros</th>
+		<th width="50%">Cons</th>
+	</tr>
+	<tr>
+		<td>Documented and unit tested code base to build off. Laurent recently modified the system design to make the code less obfuscated.</td>
+		<td>Still a complicated code base. Lengthy development time.</td>
+	</tr>
+	<tr>
+		<td>Scalable Vector Graphic (SVG) rendering exists within <i>Aruspix</i> for common music notation. Would have to be modified for medieval notation.</td>
+		<td>SVG rendering implementation incomplete even for common music notation. Laurent mentioned in an email that, "I did not update the SVG output format, ... there is no system or layer, for example."</td>
+	</tr>
+	<tr>
+	    <td>Beginning code base for neume editor versus a brand new project.</td>
+		<td>Neume editor within <i>Aruspix</i> is still in beginning stages of development.</td>
+	</tr>
+	<tr>
+		<td>In the end, <i>Aruspix</i> will generate a valid MEI document from the maintaned libMEI data structure in memory.</td>
+		<td>MEI import/export for medieval notation has not been implemented yet in the <i>Aruspix</i> editor.</td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>Each note movement or score modification on the client must be sent back to <i>Aruspix</i> running on the server to do sanity checks, update the data model, and possibly rerender the SVG file to send back to the client. Potential for large latency of a server response.</td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>Double the work? Must implement the neume editor within <i>Aruspix</i>, followed by the javascript editor on the web. The problem is that the javascript editor will need sufficient musical knowledge (ie., moving note on the y-axis must snap to valid pitch locations) to operate efficiently. We could implement a musically unaware frontend, responsible only for graphical manipulations, and then send coordinates to the server to do the sanity checks; implemented in this way, the lag will likely become unmanageable.</td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>Client-server architecture increases system complexity. Harder to debug.</td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>Have to host <i>Aruspix</i> on a server and write a CGI wrapper to receive incoming requests and route them to <i>Aruspix</i>.</td>
+	</tr>
+</table>
+
+### Javascript SVG Libraries Investigated
+* [[jQuery SVG|http://keith-wood.name/svg.html]]
+	* (+) Allows groups and group transformations.
+	* (+) Allows SVG to be loaded inline or from a file.
+	* (-) No click and drag functionality built into the library. Would have to be written from coordinates received from onClick events.
+* [[Raphaël|http://raphaeljs.com/]]
+	* (+) Easy to use. Fast development.
+	* (+) Click and drag functionality. Many animations built in.
+	* (-) SVG import not natively available in the library. Open source library available to import SVG ([[raphaël-svg-import|https://github.com/wout/raphael-svg-import]]), but is not complete for our purposes (in README, "TODO: SVG group to Raphaël set conversion"). 
+	* (-) Dragging sets (ie., set containing note head and stem) not natively available in the library.
+	* (-) Bug? Can not handle nested transformations (translations, rotations, and scalings).
+
+### Known Development Time-sinks
+* Developing protocol for sending information between the client and server.
+* _Aruspix_ editor MEI import/export.
+* Festa dias font clean-up.
+
+## Homebrew Canvas/SVG
+
+<table>
+	<tr>
+		<th width="50%">Pros</th>
+		<th width="50%">Cons</th>
+	</tr>
+	<tr>
+		<td>Starting fresh allows us to design the system from scratch, instead of being constrained by the architecture of <i>Aruspix</i>.</td>
+		<td>Time must be allocated for initial system design.</td>
+	</tr>
+	<tr>
+		<td>Development in javascript is arguably faster than development in C++. There are many libraries written in javascript for user interface commands and events (jQuery, etc.)</td>
+		<td>Since libMEI is not ported to javascript, import/export MEI to render in the editor would have to be implemented.</td>
+	</tr>
+    <tr>
+        <td>Since all manipulations are done on the client side, fast and almost instantaneous results.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Directly available online as a web application.</td>
+        <td></td>
+    </tr>
+	<tr>
+		<td>If using SVG, we have a DOM structure which we can easily query using jQuery SVG to form the resulting MEI.</td>
+		<td></td>
+	</tr>
+</table>
+
+### Javascript Canvas/SVG Libraries and Tools Investigated
+* [[VexFlow|http://vexflow.com/]]
+    * (+) Directly converts internal data structure to HTML5 canvas.
+    * (+) Keeps a representation of the musical structures in memory on the client side. Access to both graphical and musical information.
+    * (+) Keeps a map of note coordinates to easily figure out what is being clicked on.
+    * (+) Source code is modularized well. Would only have to touch a few classes (namely, formatter.js, timesignature.js, stavenote.js, note.js) to remove the time signature information. Or we could leave it as is and take an approach similar to Finale medieval editor and dynamically change the time signature information on the fly as notes are added and changed.
+    * (-) Currently only supports common music notation. Would have to fork the github repository and modify for medieval notation. Would have to modify the formatter (rendering engine) to not consider time signature information, 4 staff lines, etc.
+* [[Cloud Composer 5|http://www.gregjopa.com/2011/08/html5-cloud-composer-app/]]: a very simple (more proof of concept) editor using VexFlow.
+    * (+) A good starting point.
+    * (-) By no means complete. A lot is hardcoded since this was a hack implemented in a day at Google’s HTML5 Web App Hackathon event in Chicago, IL.
+
+### Known Development Time-sinks
+* Modifying VexFlow data structure and rendering formatter for neumes.
+* Converting neume font to .js and using it within VexFlow.
+* Import/Export MEI
+
+### On Canvas versus SVG
+[[Great article|http://blogs.msdn.com/b/ie/archive/2011/04/22/thoughts-on-when-to-use-canvas-and-svg.aspx]] describing both the technologies and when it's best to use them.
+
+* Use SVG: "graphics model persists" versus Canvas "fire and forget". Use when you need to observe/print whole image, but also need to "drill into the detail". When you want to "include an interactive experience involving hover effects, selection, tabbing between items, and scaling." versus Canvas, which "requires you code your own hit detection using the event object’s mouse coordinates"-("Code can and does exist in the form of graphing libraries to enable specific hit detection on graphs using pixel data").
+* Use Canvas: when you require speed but "don’t require retention of what was drawn". If you need to manipulate individual pixels.
