@@ -17,7 +17,8 @@ This page gives an description of the various groupings you can produce in Neon.
 
 **Podatus Subpunctis**: Two ascending notes followed by two descending notes. Requires: **4 neumes**
 
-**Podatus Subpunctis Resupinus**: Two ascending notes followed by two descending notes and one final ascending note. Rquires: **5 neumes**
+**Podatus Subpunctis Resupinus**: Two ascending notes followed by two descending notes and one final ascending note. 
+Requires: **5 neumes**
 
 **Scandicus** : Three ascending notes. Requires: **3 neumes**
 
