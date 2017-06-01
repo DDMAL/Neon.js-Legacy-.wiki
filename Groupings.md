@@ -30,9 +30,9 @@ Requires: **5 neumes**
 
 **Torculus Resupinus**: Four notes in a down-up-down-up formation. Requires: **4 neumes**
 
-**Porrectus**: A high note, a low note, and another high note. The two high notes cannot be the same since this would result in a Torculus grouping. Requires: **3 neumes**
+**Porrectus**: Three notes in a up-down-up formation. Requires: **3 neumes**
 
-**Porrectus Flexus**: A porrectus with a descending note at the end. Requires: **4 neumes**
+**Porrectus Flexus**: Four notes in an up-down-up-down formation. Requires: **4 neumes**
 
 **Porrectus Subpunctis**: A porrectus with two descending notes at the end. Requires: **5 neumes**
 
