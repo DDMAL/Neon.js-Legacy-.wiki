@@ -17,3 +17,11 @@ This is where you insert new elements such as:
 * **Divisions**: You can select the type of division you wish to insert by selecting the appropriate button.
 * **Systems**: There is only one type of system to insert. However, you must adjust the slider to specify which system number you are inserting. This will approriatly update the .mei file.
 * **Clefs**: You can select the type of clef you wish to insert by selecting the appropriate button.
+
+#### Edit
+This is where you edit the already inserted elements. If you select a single element by clicking on it (neume, clef, division...), several editing options will appear in the side bar:
+
+* **Neumes**: You can change their hesdshape from the dropdown menu and add/remove Ornements by clicking on the approriate buttons.
+* **Divisions**: You can change the type of division by selecting the appropriate button.
+* **Systems**: If you select a system, white boxes will appear on the corners, and you can shorten or extend the length of the system by clicking and dragging.
+* **Clefs**: You can change the type of clef by selecting the appropriate button. Keep in mind that you **cannot** delete the first clef on a system without first deleting all the other elements on the system.
