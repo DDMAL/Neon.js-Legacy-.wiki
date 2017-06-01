@@ -37,3 +37,5 @@ Requires: **5 neumes**
 **Porrectus Subpunctis**: A porrectus with two descending notes at the end. Requires: **5 neumes**
 
 **Porrectus Subpunctis Resupinus**: A porrectus subpunctis with a final ascending note at the end. Requires: **6 neumes**
+
+**Compound**: Is a combination of several groupings.
