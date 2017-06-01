@@ -1,4 +1,4 @@
-###Welcome to the Neon.js wiki!
+#Welcome to the Neon.js wiki!
 
 Here you can access a step by step **Tutorial** to get started with Neon.
 
