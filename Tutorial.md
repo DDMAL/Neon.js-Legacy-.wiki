@@ -13,15 +13,15 @@ Welcome to the **Neon** tutorial! This tutorial will take you through Neon's var
 Once you select which score you wish to work on, you are redirected to the **Editing** page. At the top of the page you can use the sliders to adjust the **glyph** and **image** opacity. There are also two buttons to toggle between **Insert** and **Edit** mode.
 #### Insert
 This is where you insert new elements such as:
-* **Neumes**: when inserting neumes you can select their hesdshape from the dropdown menu and add Ornements by clicking on the approriate buttons.
+* **Neumes**: when inserting neumes you can select their headshape from the dropdown menu and add Ornaments by clicking on the appropriate buttons.
 * **Divisions**: You can select the type of division you wish to insert by selecting the appropriate button.
-* **Systems**: There is only one type of system to insert. However, you must adjust the slider to specify which system number you are inserting. This will approriatly update the .mei file.
+* **Systems**: There is only one type of system to insert. However, you must adjust the slider to specify which system number you are inserting. This will appropriately update the .mei file.
 * **Clefs**: You can select the type of clef you wish to insert by selecting the appropriate button.
 
 #### Edit
 This is where you edit the already inserted elements. If you select a single element by clicking on it (neume, clef, division...), several editing options will appear in the side bar:
 
-* **Neumes**: You can change their hesdshape from the dropdown menu and add/remove Ornements by clicking on the approriate buttons.
+* **Neumes**: You can change their headshape from the dropdown menu and add/remove Ornaments by clicking on the appropriate buttons.
 * **Divisions**: You can change the type of division by selecting the appropriate button.
 * **Systems**: If you select a system, white boxes will appear on the corners, and you can shorten or extend the length of the system by clicking and dragging.
 * **Clefs**: You can change the type of clef by selecting the appropriate button. Keep in mind that you **cannot** delete the first clef on a system without first deleting all the other elements on the system.
