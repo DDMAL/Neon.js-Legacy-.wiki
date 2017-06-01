@@ -25,3 +25,7 @@ This is where you edit the already inserted elements. If you select a single ele
 * **Divisions**: You can change the type of division by selecting the appropriate button.
 * **Systems**: If you select a system, white boxes will appear on the corners, and you can shorten or extend the length of the system by clicking and dragging.
 * **Clefs**: You can change the type of clef by selecting the appropriate button. Keep in mind that you **cannot** delete the first clef on a system without first deleting all the other elements on the system.
+
+Another important functionality to take note of is the **Group/Ungroup** actions. If you click and drag over a cluster of neumes, you can choose to group or ungroup them:
+* **Group**: Select the cluster of neumes you wish to group and the select the appropriate grouping from the dropdown menu. All the groupings require specific neume placements in order to work. Please refer to the [Groupings Glossary](https://github.com/DDMAL/Neon.js/wiki/Groupings-Glossary) for detailed descriptions of the available groupings.
+* **Ungroup**: To ungroup, simply select a set of grouped neumes and click on the **Ungroup** button.
