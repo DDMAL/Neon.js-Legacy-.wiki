@@ -1,10 +1,11 @@
-![](file:///Users/zoemclennan/Desktop/Grouping%20Wiki/distropha.png)Grouping Neumes
+Grouping Neumes
 ===============
 
 This page gives an description of the various groupings you can produce in Neon.
 
 **Distropha** : Two notes in succession. Requires: **2 neumes**
-![](file:///Users/zoemclennan/Desktop/Grouping%20Wiki/distropha.png)
+[[file:///Users/zoemclennan/Desktop/Grouping%20Wiki/distropha.png]]
+
 
 **Tristropha** : Three notes in succession. Requires: **3 neumes**
 
