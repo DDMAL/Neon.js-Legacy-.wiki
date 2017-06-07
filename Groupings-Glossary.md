@@ -75,6 +75,8 @@ Requires: **5 neumes**
 **Compound**: Is a combination of several groupings.
 
 
+***
+
 
 Image credits: http://www.lphrc.org/Chant/
 
