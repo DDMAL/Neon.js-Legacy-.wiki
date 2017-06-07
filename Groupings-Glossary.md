@@ -5,7 +5,11 @@ This page gives an description of the various groupings you can produce in Neon.
 
 **Distropha** : Two notes in succession. Requires: **2 neumes**
 
+![Distropha](http://i.imgur.com/LOGDArh.png)
+
 **Tristropha** : Three notes in succession. Requires: **3 neumes**
+
+![Tristropha](http://i.imgur.com/hpygRzr.png)
 
 **Clivis**: Two descending notes. Requires: **2 neumes** 
 
@@ -13,34 +17,64 @@ This page gives an description of the various groupings you can produce in Neon.
 
 **Climacus**: Three descending notes. Requires: **3 neumes**
 
+![Climacus](http://i.imgur.com/BrxegUk.gif)
+
 **Climacus Resupinus**: Three descending notes followed by an ascending note. Requires: **4 neumes**
+
+![Climacus Resupinus](http://i.imgur.com/ZLwMk6R.gif)
 
 **Podatus**: Two ascending notes. Requires: **2 neumes**
 
+![Podatus](http://i.imgur.com/RxY1ZLS.gif)
+
 **Podatus Subpunctis**: Two ascending notes followed by two descending notes. Requires: **4 neumes**
+
+![Podatus Subpunctis](http://i.imgur.com/bYs3Bek.gif)
 
 **Podatus Subpunctis Resupinus**: Two ascending notes followed by two descending notes and one final ascending note. 
 Requires: **5 neumes**
 
+![Podatus Subpunctis Resupnis](http://i.imgur.com/2NcVcqQ.png)
+
 **Scandicus** : Three ascending notes. Requires: **3 neumes**
+
+![Scandicus](http://i.imgur.com/khQEIDt.gif)
 
 **Scandicus Flexus**: Three ascending notes followed by one descending note. Requires: **4 neumes**
 
+![Scandicus Flexus](http://i.imgur.com/hcOgBpD.gif)
+
 **Scandicus Subpunctis**: Three ascending notes followed by two descending notes. Requires: **5 neumes**
+
+![Scandicus Subpunctis](http://i.imgur.com/7Oa7i3C.png)
 
 **Torculus**: Three notes in a down-up-down formation. Requires: **3 neumes**
 
+![Torculus](http://i.imgur.com/y8uajO8.gif)
+
 **Torculus Resupinus**: Four notes in a down-up-down-up formation. Requires: **4 neumes**
+
+![Torculus Resupinus](http://i.imgur.com/oMLl4p8.gif)
 
 **Porrectus**: Three notes in a up-down-up formation. Requires: **3 neumes**
 
+![Porrectus](http://i.imgur.com/DEbeRyh.gif)
+
 **Porrectus Flexus**: Four notes in an up-down-up-down formation. Requires: **4 neumes**
+
+![Porrectus Flexus](http://i.imgur.com/VIEDJJu.gif)
 
 **Porrectus Subpunctis**: A porrectus with two descending notes at the end. Requires: **5 neumes**
 
+![Porrectus Subpunctis](http://i.imgur.com/cvg9AP2.png)
+
 **Porrectus Subpunctis Resupinus**: A porrectus subpunctis with a final ascending note at the end. Requires: **6 neumes**
+
+![Porrectus Subpunctis Resupinus](http://i.imgur.com/jfaiUzH.png)
 
 **Compound**: Is a combination of several groupings.
 
 
+
 Image credits: http://www.lphrc.org/Chant/
+Image links: http://imgur.com/a/B6fRm
