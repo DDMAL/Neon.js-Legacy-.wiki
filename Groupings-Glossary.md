@@ -77,4 +77,5 @@ Requires: **5 neumes**
 
 
 Image credits: http://www.lphrc.org/Chant/
+
 Image links: http://imgur.com/a/B6fRm
