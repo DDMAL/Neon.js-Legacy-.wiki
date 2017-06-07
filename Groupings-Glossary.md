@@ -7,7 +7,8 @@ This page gives an description of the various groupings you can produce in Neon.
 
 **Tristropha** : Three notes in succession. Requires: **3 neumes**
 
-**Clivis**: Two descending notes. Requires: **2 neumes**
+**Clivis**: Two descending notes. Requires: **2 neumes** 
+![Clivis](http://i.imgur.com/AKcOpvI.gif)
 
 **Climacus**: Three descending notes. Requires: **3 neumes**
 
@@ -39,3 +40,6 @@ Requires: **5 neumes**
 **Porrectus Subpunctis Resupinus**: A porrectus subpunctis with a final ascending note at the end. Requires: **6 neumes**
 
 **Compound**: Is a combination of several groupings.
+
+
+Image credits: http://www.lphrc.org/Chant/
