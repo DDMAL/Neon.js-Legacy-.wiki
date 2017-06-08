@@ -15,7 +15,7 @@ This page gives an description of the various groupings you can produce in Neon.
 
 ![Clivis](http://i.imgur.com/AKcOpvI.gif)
 
-**Climacus**: Three descending notes. Requires: **3 neumes**
+**Climacus**: Three or more descending notes. Requires: **3+ neumes**
 
 ![Climacus](http://i.imgur.com/BrxegUk.gif)
 
