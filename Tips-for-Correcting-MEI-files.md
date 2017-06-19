@@ -1,9 +1,27 @@
 # **N**eume **E**ditor **ON**line.
 
-## Tips for Correcting MEI files
+## Steps for Correcting MEI files
 
-### Empty System
+### 1. Empty Systems
 
 Often, when an entire system is empty when loading a new file, the issue is that the OMR process did not catch the clef at the beginning of the system. All the neumes/divisions are in the MEI file, but are unable to be rendered without a clef on the system.
 
-The solution is to **place a clef at the correct position** at the beginning of the empty system, and then **refresh the page**. The clef will be saved to the MEI file, and when you reload the page, all the missing objects on the system should appear.
+The solution is to **place a c clef at the correct position** at the beginning of the empty system, and then **refresh the page**. FOR THE SALZINNES 2013 TEST, even if on the image the clef is an f clef, all of the notes are saved as if the clef was a c clef, meaning putting an f clef will place all the notes 4 pitches off. The clef will be saved to the MEI file, and when you reload the page, all the missing objects on the system should appear.
+
+*Note: If there are systems that are split into two, and neither has notes on it, to put the clef on the system that is higher up vertically. This may be either the left or right system. If it's the right one, you will have to move the clef to the correct position after step 2 and refresh again.
+
+### 2. Merging Systems
+
+When the original image file has a staff that is not perfectly straight, sometimes the OMR process will detect it as two separate stafflines. In cases where this happens, usually all the note information is stored on the one that is slightly higher up vertically, and the other one contains no information.
+
+Making sure you do this after the first step if neither system has notes that appear, disable the staff lock in edit mode and box the two system you wish to merge. You can then click the **merge systems** button on the side bar, or use the hotkey **m** to merge them. The systems will disappear and replaced by an empty larger system. You will need to refresh the page in order to make the notes appear on this new system (This is due to the way notes depend on clefs to render).
+
+*Note: You can merge all the broken systems in a row before needing to refresh. 
+
+### 3. Correcting the notes
+
+This is the fun part! Now you can go through each line note by note and see if it lines up with the background image. The best configuration I've found for this is to set image opacity to ~50%, glyph opacity to 100%, and using the **Hide Glyph Hotkey, "H"** in order to quickly compare the glyphs to the underlying image. The most common things to look out for are:
+
++ Missing notes/divisions: Place the correct note from the insert menu where it should be on the image
++ Incorrect pitches: A lot of times a group of notes are a few pitches off. Just select them and drag them down.
++ Ungrouped neumes/Incorrect groupings: Simply arrange the notes in the correct arrangement, ungrouping if needed, then select the correct grouping from the dropdown.
