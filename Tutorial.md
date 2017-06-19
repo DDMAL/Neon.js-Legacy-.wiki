@@ -40,3 +40,4 @@ Another important functionality to take note of is the **Group/Ungroup** actions
 * **Delete**: Click on element to delete and click **delete**.
 * **Refresh**: Refreshes the page.
 * **Select All**: Selects all the elements on the page.
+* **Stafflock**: Toggle ability to select the stafflines.
