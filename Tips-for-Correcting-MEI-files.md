@@ -2,6 +2,10 @@
 
 ## Steps for Correcting MEI files
 
+### 0. MEI Check
+
+Make sure that in the MEI file, the SB numbering is in numerical order! In the salzinnes 2013 test, sometimes it jumps from 1, 2, 11, 12 ... 3, 4 .. instead of just in increasing order. Certain features will not work if this is the case.
+
 ### 1. Empty Systems
 
 Often, when an entire system is empty when loading a new file, the issue is that the OMR process did not catch the clef at the beginning of the system. All the neumes/divisions are in the MEI file, but are unable to be rendered without a clef on the system.
