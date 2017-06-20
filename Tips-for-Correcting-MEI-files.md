@@ -10,9 +10,9 @@ Make sure that in the MEI file, the SB numbering is in numerical order! In the s
 
 Often, when an entire system is empty when loading a new file, the issue is that the OMR process did not catch the clef at the beginning of the system. All the neumes/divisions are in the MEI file, but are unable to be rendered without a clef on the system.
 
-The solution is to **place a c clef at the correct position** at the beginning of the empty system, and then **refresh the page**. You can check the correct positioning by increasing the image opacity.
+The solution is to **place a clef at the correct position** at the beginning of the empty system, and then **refresh the page**. You can check the correct positioning by increasing the image opacity. The clef will be saved to the MEI file, and when you reload the page, all the missing objects on the system should appear.
 
-FOR THE SALZINNES 2013 TEST, even if on the image the clef is an f clef, all of the notes are saved as if the clef was a c clef, meaning putting an f clef will place all the notes 3 pitches off. The clef will be saved to the MEI file, and when you reload the page, all the missing objects on the system should appear.
+FOR THE SALZINNES 2013 TEST, even if on the image the clef is an f clef, all of the notes could be saved as if the clef was a c clef (or vice versa), meaning putting an f clef will place all the notes 3 pitches off. There is no solution to this, but you can group select and move all the pitches down if this happens.
 
 *Note: If there are systems that are split into two, and neither has notes on it, to put the clef on the system that is higher up vertically. This may be either the left or right system. If it's the right one, you will have to move the clef to the correct position after step 2 and refresh again.
 
