@@ -20,7 +20,7 @@ FOR THE SALZINNES 2013 TEST, even if on the image the clef is an f clef, all of 
 
 When the original image file has a staff that is not perfectly straight, sometimes the OMR process will detect it as two separate stafflines. In cases where this happens, usually all the note information is stored on the one that is slightly higher up vertically, and the other one contains no information.
 
-Making sure you do this after the first step if neither system has notes that appear, disable the staff lock in edit mode and box the two system you wish to merge. You can then click the **merge systems** button on the side bar, or use the hotkey **m** to merge them. The systems will disappear and replaced by an empty larger system. You will need to refresh the page in order to make the notes appear on this new system (This is due to the way notes depend on clefs to render).
+Making sure you do this after the first step if neither system has notes that appear, **disable the staff lock** in edit mode and box the two system you wish to merge. You can then click the **merge systems** button on the side bar, or use the hotkey **m** to merge them. The systems will disappear and replaced by an empty larger system. You will need to refresh the page in order to make the notes appear on this new system (This is due to the way notes depend on clefs to render).
 
 *Note: You can merge all the broken systems in a row before needing to refresh. 
 
