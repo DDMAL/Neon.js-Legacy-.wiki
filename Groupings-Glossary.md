@@ -46,7 +46,7 @@ Requires: **5 neumes**
 
 **Scandicus** : Three ascending notes. Requires: **3 neumes**
 
-![Scandicus](http://i.imgur.com/khQEIDt.gif)
+![Scandicus](http://i.imgur.com/b5S0szl.png) &rarr; ![Scandicus](http://i.imgur.com/XDzgDsU.png)
 
 **Scandicus Flexus**: Three ascending notes followed by one descending note. Requires: **4 neumes**
 
