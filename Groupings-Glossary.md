@@ -5,7 +5,7 @@ This page gives an description of the various groupings you can produce in Neon.
 
 **Distropha** : Two notes in succession. Requires: **2 neumes**
 
-![Distropha]([Imgur](http://i.imgur.com/WE8iai8.png)
+![Distropha](http://i.imgur.com/WE8iai8.png)
 
 **Tristropha** : Three notes in succession. Requires: **3 neumes**
 
