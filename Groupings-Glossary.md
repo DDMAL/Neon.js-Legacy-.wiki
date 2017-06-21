@@ -80,8 +80,9 @@ Requires: **5 neumes**
 
 ![Porrectus Subpunctis Resupinus](http://i.imgur.com/WOBMOQH.png) &rarr; ![Porrectus Subpunctis Resupinus](http://i.imgur.com/5DbJd84.png)
 
-**Compound**: Is a combination of several groupings.These grouping must already be grouped in order for the compound functionality to work.
+**Compound**: Is a combination of several groupings. There is one common example below but there are many possibilities.
 
+![Compound](http://i.imgur.com/GSjQFYo.png) &rarr; ![Compound](http://i.imgur.com/R5tD2sx.png)
 
 ***
 
