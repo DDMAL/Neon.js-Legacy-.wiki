@@ -50,35 +50,35 @@ Requires: **5 neumes**
 
 **Scandicus Flexus**: Three ascending notes followed by one descending note. Requires: **4 neumes**
 
-![Scandicus Flexus](http://i.imgur.com/hcOgBpD.gif)
+![Scandicus Flexus](http://i.imgur.com/TnnCubS.png) &rarr; ![Scandicus Flexus](http://i.imgur.com/bUZoj4V.png)
 
 **Scandicus Subpunctis**: Three ascending notes followed by two descending notes. Requires: **5 neumes**
 
-![Scandicus Subpunctis](http://i.imgur.com/7Oa7i3C.png)
+![Scandicus Subpunctis](http://i.imgur.com/TbMPOgR.png) &rarr; ![Scandicus Subpunctis](http://i.imgur.com/KXlW9EE.png)
 
 **Torculus**: Three notes in a down-up-down formation. Requires: **3 neumes**
 
-![Torculus](http://i.imgur.com/y8uajO8.gif)
+![Torculus](http://i.imgur.com/FPCqZUr.png) &rarr; ![Torculus](http://i.imgur.com/A7tvWtz.png)
 
 **Torculus Resupinus**: Four notes in a down-up-down-up formation. Requires: **4 neumes**
 
-![Torculus Resupinus](http://i.imgur.com/oMLl4p8.gif)
+![Torculus Resupinus](http://i.imgur.com/hMotoZX.png) &rarr; ![Torculus Resupinus](http://i.imgur.com/aQG6M1z.png)
 
 **Porrectus**: Three notes in a up-down-up formation. Requires: **3 neumes**
 
-![Porrectus](http://i.imgur.com/DEbeRyh.gif)
+![Porrectus](http://i.imgur.com/RVREKZM.png) &rarr; ![Porrectus](http://i.imgur.com/AqPHvaf.png)
 
 **Porrectus Flexus**: Four notes in an up-down-up-down formation. Requires: **4 neumes**
 
-![Porrectus Flexus](http://i.imgur.com/VIEDJJu.gif)
+![Porrectus Flexus](http://i.imgur.com/7NalSdC.png) &rarr; ![Porrectus Flexus](http://i.imgur.com/P5Mqp8U.png)
 
 **Porrectus Subpunctis**: A porrectus with two descending notes at the end. Requires: **5 neumes**
 
-![Porrectus Subpunctis](http://i.imgur.com/cvg9AP2.png)
+![Porrectus Subpunctis](http://i.imgur.com/NS9JrJi.png) &rarr; ![Porrectus Subpunctis](http://i.imgur.com/0ANTDMW.png)
 
 **Porrectus Subpunctis Resupinus**: A porrectus subpunctis with a final ascending note at the end. Requires: **6 neumes**
 
-![Porrectus Subpunctis Resupinus](http://i.imgur.com/jfaiUzH.png)
+![Porrectus Subpunctis Resupinus](http://i.imgur.com/WOBMOQH.png) &rarr; ![Porrectus Subpunctis Resupinus](http://i.imgur.com/5DbJd84.png)
 
 **Compound**: Is a combination of several groupings.These grouping must already be grouped in order for the compound functionality to work.
 
