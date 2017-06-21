@@ -9,11 +9,11 @@ This page gives an description of the various groupings you can produce in Neon.
 
 **Tristropha** : Three notes in succession. Requires: **3 neumes**
 
-![Tristropha](http://i.imgur.com/hpygRzr.png)
+![Tristropha](http://i.imgur.com/g8oSdGy.png)
 
 **Clivis**: Two descending notes. Requires: **2 neumes** 
 
-![Clivis](http://i.imgur.com/AKcOpvI.gif)
+![Clivis](http://i.imgur.com/BrknZWg.png)(http://i.imgur.com/oKlGhOS.png)
 
 **Cephalicus**: This is the liquescent Clivis. Has the same layout of two descending notes. Requires: **2 neumes**
 
