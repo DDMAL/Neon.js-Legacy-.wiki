@@ -38,11 +38,11 @@ This page gives an description of the various groupings you can produce in Neon.
 **Podatus Subpunctis Resupinus**: Two ascending notes followed by two descending notes and one final ascending note. 
 Requires: **5 neumes**
 
-![Podatus Subpunctis Resupnis](http://i.imgur.com/2NcVcqQ.png)
+![Podatus Subpunctis Resupnis](http://i.imgur.com/uV8X8fI.png) &rarr; ![Podatus Subpunctis Resupnis](http://i.imgur.com/FhO79A4.png)
 
 **Epiphonus**: This is the liquescent Podatus. Has the same layout as two ascending notes. Requires: **2 neumes**
 
-![Epiphonus](http://i.imgur.com/OJisEOd.png)
+![Podatus](http://i.imgur.com/SqaYjIA.png) &rarr; ![Epiphonus](http://i.imgur.com/15noH9E.png)
 
 **Scandicus** : Three ascending notes. Requires: **3 neumes**
 
