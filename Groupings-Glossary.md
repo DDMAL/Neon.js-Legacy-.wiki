@@ -17,15 +17,15 @@ This page gives an description of the various groupings you can produce in Neon.
 
 **Cephalicus**: This is the liquescent Clivis. Has the same layout of two descending notes. Requires: **2 neumes**
 
-![Clivis](http://i.imgur.com/BrknZWg.png)![Cephalicus](http://i.imgur.com/fHqQh3N.png)
+![Clivis](http://i.imgur.com/BrknZWg.png) &rarr; ![Cephalicus](http://i.imgur.com/fHqQh3N.png)
 
 **Climacus**: Three or more descending notes. Requires: **3+ neumes**
 
-![Climacus](http://i.imgur.com/BrxegUk.gif)
+![Climacus](http://i.imgur.com/pHGRDy3.png) &rarr; ![Climacus](http://i.imgur.com/VCpD37X.png)
 
 **Climacus Resupinus**: Three descending notes followed by an ascending note. Requires: **4 neumes**
 
-![Climacus Resupinus](http://i.imgur.com/ZLwMk6R.gif)
+![Climacus Resupinus](http://i.imgur.com/hv6qgRX.png) &rarr; ![Climacus Resupinus](http://i.imgur.com/epNQgax.png)
 
 **Podatus**: Two ascending notes. Requires: **2 neumes**
 
