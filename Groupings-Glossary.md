@@ -13,7 +13,7 @@ This page gives an description of the various groupings you can produce in Neon.
 
 **Clivis**: Two descending notes. Requires: **2 neumes** 
 
-![Clivis](http://i.imgur.com/BrknZWg.png)(http://i.imgur.com/oKlGhOS.png)
+![Clivis](http://i.imgur.com/BrknZWg.png)![Clivis](http://i.imgur.com/oKlGhOS.png)
 
 **Cephalicus**: This is the liquescent Clivis. Has the same layout of two descending notes. Requires: **2 neumes**
 
