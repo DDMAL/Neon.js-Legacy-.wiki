@@ -29,7 +29,7 @@ This page gives an description of the various groupings you can produce in Neon.
 
 **Podatus**: Two ascending notes. Requires: **2 neumes**
 
-![Podatus](http://i.imgur.com/SqaYjIA.png) &rarr; ![Podatus](http://i.imgur.com/RSLRVZT.png)
+![Podatus](http://i.imgur.com/QkccCzW.png) &rarr; ![Podatus](http://i.imgur.com/5AZ3GEu.png)
 
 **Podatus Subpunctis**: Two ascending notes followed by two descending notes. Requires: **4 neumes**
 
