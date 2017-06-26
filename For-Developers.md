@@ -19,3 +19,7 @@ Once fabric is loaded, all the interactions (including deletion, insertion, move
 ## Changing the MEI files
 
 Changing the MEI file is done by POSTs which are mostly started in src/nn/squarenoteinteraction.js. The route the post takes is to server.py -> neonsrv/tornadoapi.py -> neonsrv/modifymei.py. In the latter two files, the class names are very clear on what the function does. All code related to actually updating the MEI database should be done in python, in the neonsrv folder.
+
+## Cheironomic Editing
+
+Past developers have made some headway in the implementation of the editing of cheironomic scores. You will notice that it's present throughout the entire JS project. If you wish to continue it's development, first create a **cheironomic** folder in your MEI_DIRECTORY and then uncomment the code on line **127-136** in **templates/demo.html**. This will allow you to upload and save cheironomic scores and view the cheironomic editing page.
