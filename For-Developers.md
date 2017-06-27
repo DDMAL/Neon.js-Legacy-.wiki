@@ -22,4 +22,4 @@ Changing the MEI file is done by POSTs which are mostly started in src/nn/square
 
 ## Cheironomic Editing
 
-Past developers have made some headway in the implementation of the editing of cheironomic scores. You will notice that it's present throughout the entire JS project. If you wish to continue it's development, first create a **cheironomic** folder in your MEI_DIRECTORY and then uncomment the code on lines **127-136** in **templates/demo.html**. This will allow you to upload and save cheironomic scores and view the cheironomic editing page.
+Past developers have made some headway in the implementation of editing of cheironomic scores. You will notice that it's present throughout the entire JS project. If you wish to continue it's development, first create a **cheironomic** folder in your MEI_DIRECTORY and then uncomment the code on lines **127-136** in **templates/demo.html**. This will allow you to upload and save cheironomic scores and view the cheironomic editing page.
