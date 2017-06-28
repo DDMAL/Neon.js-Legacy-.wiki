@@ -6,7 +6,7 @@ The Neon.js tutorial will run you through the basic functionality of Neon and ge
 
 Our editing features are built to be as intuitive as possible. First, switch to the edit tab by clicking on the blue edit button, or using `e`. 
 
-You can select elements by clicking on them, or if they're too small you can drag a box over them. You can then move them around to place them in the correct position. You can do this to groups too; try moving the first set of neumes into the correct position.
+You can select elements by clicking on them, or if they're too small you can drag a box over them. You can then move them around to place them in the correct position. You can do this to groups too; try moving the first set of neumes into the correct position. If you are having difficulty seeing the images to match with, try using the `h` hotkey in order to temporarily make the glyphs transparent.
 
 *An alternative control method is to use the up and down arrow keys to reposition the neumes after selection.
 
@@ -30,11 +30,11 @@ You'll notice that the system is broken into two chunks. This is because in the 
 
 ## 3. Insert Mode
 
-To start, switch to insert mode by either clicking on the blue button, or using the `i` hotkey. There are currently 4 different elements to insert. Start by selecting the system button or `s` and placing it in the correct position, as indicated by the background image. Note that you should set the system to be system #1 using the slider on the sidebar, as it is the first system on the page (All the systems after will have their system numbers modified).
+To start, switch to insert mode by either clicking on the blue button, or using the `i` hotkey. There are currently 4 different elements to insert. Start by selecting the system button or `s` and placing it in the correct position, as indicated by the background image. 
 
 [IMG]
 
-With a system down, you can start adding elements to it. Switch to the clef insertion by using the button or `c`, and place an f-clef down at the correct position on the system according to the image. If you are having difficulty seeing the images to match with, try using the `h` hotkey in order to temporarily make the glyphs transparent.
+With a system down, you can start adding elements to it. Switch to the clef insertion by using the button or `c`, and place an f-clef down at the correct position on the system according to the image. Don't forget to use the `h` hotkey to check!
 
 [IMG]
 
