@@ -20,7 +20,7 @@ To group, simply drag select the neumes you want to group, and select the correc
 
 ## 2. Insert Mode
 
-To start, switch to insert mode by either clicking on the blue button, or using the `i` hotkey. (You can also switch between edit and insert using the `tab` button) There are currently 4 different elements to insert. Start by selecting the system button or `s` and placing it in the correct position, as indicated by the background image. 
+To start, switch to insert mode by either clicking on the blue button, or using the `r` hotkey. (You can also switch between edit and insert using the `tab` button) There are currently 4 different elements to insert. Start by selecting the system button or `s` and placing it in the correct position, as indicated by the background image. 
 
 ![](http://i.imgur.com/WjtyDF5.png)
 
@@ -42,6 +42,8 @@ You'll notice that the system is broken into two chunks. This is because in the 
 *Note: You MUST drag select, not shift select the systems
 
 ![](http://i.imgur.com/kGbggqA.png)
+
+A more detailed breakdown of the issues regarding the OMR process and neon can be found at our wiki page, [Tips for Correcting MEI files](https://github.com/DDMAL/Neon.js/wiki/Tips-for-Correcting-MEI-files).
 
 ### Conclusion
 
