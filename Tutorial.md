@@ -20,7 +20,7 @@ To group, simply drag select the neumes you want to group, and select the correc
 
 ## 2. Insert Mode
 
-To start, switch to insert mode by either clicking on the blue button, or using the `r` hotkey. (You can also switch between edit and insert using the `tab` button) There are currently 4 different elements to insert. Start by selecting the system button or `s` and placing it in the correct position, as indicated by the background image. 
+To start, switch to insert mode by either clicking on the blue button, or using the `q` hotkey. (You can also switch between edit and insert using the `tab` button) There are currently 4 different elements to insert. Start by selecting the system button or `s` and placing it in the correct position, as indicated by the background image. 
 
 ![](http://i.imgur.com/WjtyDF5.png)
 
@@ -34,11 +34,11 @@ From here on, use the rest of the insert tools to fill in the rest of the system
 
 Edit mode contains some more nuanced (read: hacked together) functionalities, due to the strange way that the OMR process can make mistakes in the process. This section mimics two scenarios you might encounter when correcting Salzinnes. 
 
-Oftentimes, the OMR process will mis-classify a clef as a neume, and thus will not render any of the neumes as there is no clef to give pitch position. The solution to this is to place a clef where it should be, and **refresh** the page. 
-
+Oftentimes, the OMR process will mis-classify a clef as a neume, and thus will not render any of the neumes as there is no clef to give pitch position. The solution to this is to place a clef where it should be, and let the page automatically refresh.
 ![](http://i.imgur.com/GEjnhRk.png)
 
-You'll notice that the system is broken into two chunks. This is because in the background image, sometimes if the system is not straight, the OMR recognizes it as two separate systems. To remedy this, we need to use our merge systems feature. By default, systems are 'locked' or unselectable because they would interfere with the selection of elements on the systems. To unlock them, uncheck the system lock button or using `l`. Select the two systems, and choose the merge systems button, or `m`. **You will need to refresh** for the changes to appear.
+You'll notice that the system is broken into two chunks. This is because in the background image, sometimes if the system is not straight, the OMR recognizes it as two separate systems. To remedy this, we need to use our merge systems feature. By default, systems are 'locked' or unselectable because they would interfere with the selection of elements on the systems. To unlock them, uncheck the system lock button or using `l`. Select the two systems, and choose the merge systems button, or `m`. The page will automatically refresh after the merge.
+
 *Note: You MUST drag select, not shift select the systems
 
 ![](http://i.imgur.com/kGbggqA.png)
