@@ -2,9 +2,17 @@
 
 The Neon.js tutorial will run you through the basic functionality of Neon and get you prepped in order to start correcting MEI files. These are just supplementary notes; to complete the tutorial and follow along, please open the Neon.js webpage, and select the tutorial from the top of the page to begin. If at any time you want to restart the tutorial, simply choose the revert option from the dropdown at the top of the editor page.
 
+## 0. Introduction
+
+We have two modes in Neon.js, insert and edit mode. You can switch between with `tab`, by using their hotkeys `q` and `e`, or by clicking on the blue buttons below.
+
+![](http://i.imgur.com/spRNbSc.png)
+
+In the tutorial, we will run you through each mode separately. You should be comfortable switching between them and realizing which mode you are in quickly, as it is easy to perform actions under the wrong mode unknowingly. Insert mode is entirely for inserting new elements, and almost every other functionality is contained within edit mode.
+
 ## 1. Edit Tools
 
-Our editing features are built to be as intuitive as possible. First, switch to the edit tab by clicking on the blue edit button, or using `e`. 
+Our editing features are built to be as intuitive as possible. First, make sure you are on the edit tab. You should load into edit mode by default, but if you are not you can press `e` or click on the blue edit button on the left sidebar.
 
 You can select elements by clicking on them, or if they're too small you can drag a box over them. You can then move them around to place them in the correct position. You can do this to group of neumes too. try moving the first set of neumes into the correct position. If you are having difficulty seeing the images to match with, try using the `h` hotkey in order to temporarily make the glyphs transparent.
 
@@ -34,7 +42,7 @@ From here on, use the rest of the insert tools to fill in the rest of the system
 
 Edit mode contains some more nuanced (read: hacked together) functionalities, due to the strange way that the OMR process can make mistakes in the process. This section mimics two scenarios you might encounter when correcting Salzinnes. 
 
-Oftentimes, the OMR process will mis-classify a clef as a neume, and thus will not render any of the neumes as there is no clef to give pitch position. The solution to this is to place a clef where it should be, and let the page automatically refresh.
+Oftentimes, the OMR process will mis-classify a clef as a neume, and thus will not render any of the neumes as there is no clef to give pitch position. The solution to this is to **place a clef** where it should be, and let the page automatically refresh.
 ![](http://i.imgur.com/GEjnhRk.png)
 
 You'll notice that the system is broken into two chunks. This is because in the background image, sometimes if the system is not straight, the OMR recognizes it as two separate systems. To remedy this, we need to use our merge systems feature. By default, systems are 'locked' or unselectable because they would interfere with the selection of elements on the systems. To unlock them, uncheck the system lock button or using `l`. Select the two systems, and choose the merge systems button, or `m`. The page will automatically refresh after the merge.
