@@ -14,7 +14,7 @@ In the tutorial, we will run you through each mode separately. You should be com
 
 Our editing features are built to be as intuitive as possible. First, make sure you are on the edit tab. You should load into edit mode by default, but if you are not you can press `e` or click on the blue edit button on the left sidebar.
 
-You can select elements by clicking on them, or if they're too small you can drag a box over them. You can then move them around to place them in the correct position. You can do this to group of neumes too. try moving the first set of neumes into the correct position. If you are having difficulty seeing the images to match with, try using the `h` hotkey in order to temporarily make the glyphs transparent.
+You can select elements by clicking on them, or if they're too small you can drag a box over them. You can then move them around to place them in the correct position. You can do this to group of neumes too. try moving the first set of neumes into the correct position. You will also need to change the headshape of the cavum using the sidebar options when it's selected. If you are having difficulty seeing the images to match with, try using the `h` hotkey in order to temporarily make the glyphs transparent.
 
 *An alternative control method is to use the up and down arrow keys to reposition the neumes after selection.
 
