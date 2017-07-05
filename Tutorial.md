@@ -8,7 +8,7 @@ We have two modes in Neon.js, insert and edit mode. You can switch between with 
 
 ![](http://i.imgur.com/spRNbSc.png)
 
-In the tutorial, we will run you through each mode separately. You should be comfortable switching between them and realizing which mode you are in quickly, as it is easy to perform actions under the wrong mode unknowingly. Insert mode is entirely for inserting new elements, and almost every other functionality is contained within edit mode.
+In the tutorial, we will run you through each mode separately. You should be comfortable switching between them and realizing which mode you are in, as it is easy to perform actions under the wrong mode unknowingly. Insert mode is for inserting new elements, while almost every other functionality is contained within edit mode.
 
 ## 1. Edit Tools
 
