@@ -22,7 +22,7 @@ You can select elements by clicking on them, or if they're too small you can dra
 
 One of the most important features of Neon is grouping. Oftentimes, the OMR will not be able to group neumes together into torculuses, porrectuses, etc. and the user must group the neumes manually. 
 
-To group, simply drag select the neumes you want to group, and select the correct choice from the dropdown that appears on the sidebar. There are a few confusing ones, so please check out our grouping glossary in the wiki for more info. If you make a mistake, you can ungroup using the button or `u`.
+To group, simply drag select the neumes you want to group, and select the correct choice from the dropdown that appears on the sidebar. You can also do quick grouping by pressing 'g'. There are a few confusing ones, so please check out our grouping glossary in the wiki for more info. If you make a mistake, you can ungroup using the button or `u`.
 
 ![](http://i.imgur.com/TCAn4jt.png) -> ![](http://i.imgur.com/DgmbBLT.png)
 
