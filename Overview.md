@@ -36,6 +36,7 @@ This is where you edit the already inserted elements. If you select a single ele
 Another important functionality to take note of is the **Group/Ungroup** actions. If you click and drag over a cluster of neumes, you can choose to group or ungroup them:
 * **Group**: Select the cluster of neumes you wish to group and the select the appropriate grouping from the dropdown menu. All the groupings require specific neume placements in order to work. Please refer to the [Groupings Glossary](https://github.com/DDMAL/Neon.js/wiki/Groupings-Glossary) for detailed descriptions of the available groupings.
 * **Ungroup**: To ungroup, simply select a set of grouped neumes and click on the **Ungroup** button.
+* **Merge Systems**: Highlight two misaligned staves and merge them together. **Note that this ungroups all groupings and you must manually regroup them**.
 * **Undo**: Can undo up previous action up to 50 times. If you switch scores to edit, all previous changes will be lost. However you can still revert to the initial score with the **revert** functionality.
 * **Delete**: Click on element to delete and click **delete**.
 * **Refresh**: Refreshes the page.
