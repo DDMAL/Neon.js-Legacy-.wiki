@@ -28,7 +28,7 @@ To group, simply drag select the neumes you want to group, and select the correc
 
 ## 2. Insert Mode
 
-To start, switch to insert mode by either clicking on the blue button, or using the `q` hotkey. (You can also switch between edit and insert using the `tab` button) There are currently 4 different elements to insert. Start by selecting the system button or `s` and placing it in the correct position, as indicated by the background image. 
+To start, switch to insert mode by either clicking on the blue button, or using the `q` hotkey. (You can also switch between edit and insert using the `tab` button) There are currently 4 different elements to insert. Start by selecting the system button or `s` and placing it in the correct position, as indicated by the background image. Make sure to specify the system number! In this case it is 2, so set the slider to 2 before inserting. 
 
 ![](http://i.imgur.com/WjtyDF5.png)
 
